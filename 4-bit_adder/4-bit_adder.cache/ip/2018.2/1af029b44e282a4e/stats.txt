@@ -1,0 +1,4 @@
+NumberHits:0
+Timestamp: Sat May 17 17:56:49 UTC 2025
+VLNV: xilinx.com:user:ALU_2Mux:1.0
+SynthRuntime: 63

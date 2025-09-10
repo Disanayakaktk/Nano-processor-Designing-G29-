@@ -1,0 +1,15 @@
+# Ignore everything
+*
+
+# But not these folders
+!4-bit_adder/
+!Lab 2/
+!Lab 3/
+!Lab 4/
+!Lab 5/
+!Lab 6/
+!Lab 7/
+!Lab 8/
+
+# Also don't ignore .gitignore itself
+!.gitignore
