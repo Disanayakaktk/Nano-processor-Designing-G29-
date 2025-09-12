@@ -1,0 +1,15 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Lab 8.srcs/sources_1/imports/new/AU.vhd" \
+"../../../../Lab 8.srcs/sources_1/new/AU_7_seg.vhd" \
+"../../../../Lab 8.srcs/sources_1/imports/Downloads/Lab 6/Lab 6/Lab 6.srcs/sources_1/new/Decoder_1_2.vhd" \
+"../../../../Lab 8.srcs/sources_1/imports/Downloads/Lab 3/Lab 3/Lab 3.srcs/sources_1/new/FA.vhd" \
+"../../../../Lab 8.srcs/sources_1/imports/Downloads/Lab 3/Lab 3/Lab 3.srcs/sources_1/new/HA.vhd" \
+"../../../../Lab 8.srcs/sources_1/new/LUT_16_7.vhd" \
+"../../../../Lab 8.srcs/sources_1/imports/Downloads/Lab 3/Lab 3/Lab 3.srcs/sources_1/new/RCA_4.vhd" \
+"../../../../Lab 8.srcs/sources_1/imports/Downloads/Lab 6/Lab 6/Lab 6.srcs/sources_1/new/Reg.vhd" \
+"../../../../Lab 8.srcs/sources_1/imports/Downloads/Lab 6/Lab 6/Lab 6.srcs/sources_1/new/Slow_Clk.vhd" \
+"../../../../Lab 8.srcs/sim_1/new/TB_AU_7_seg.vhd" \
+
+# Do not sort compile order
+nosort

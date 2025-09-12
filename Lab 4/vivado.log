@@ -1,0 +1,99 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Thu Jul 17 22:20:03 2025
+# Process ID: 7612
+# Current directory: C:/Vivado project/Lab 4/Lab 4/Lab 4
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14596 C:\Vivado project\Lab 4\Lab 4\Lab 4\Lab 4.xpr
+# Log file: C:/Vivado project/Lab 4/Lab 4/Lab 4/vivado.log
+# Journal file: C:/Vivado project/Lab 4/Lab 4/Lab 4\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.xpr}
+INFO: [Project 1-313] Project file moved from 'C:/Users/acer/Downloads/Lab 4/Lab 4' since last save.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'C:/../users/acer/downloads/Basys3Labs.xdc', nor could it be found using path 'C:/users/acer/downloads/Basys3Labs.xdc'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/vivadoFS/Vivado/2018.2/data/ip'.
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files C:/../users/acer/downloads/Basys3Labs.xdc] -no_script -reset -force -quiet
+remove_files  -fileset constrs_1 C:/../users/acer/downloads/Basys3Labs.xdc
+add_files -fileset constrs_1 -norecurse {{C:/Vivado project/Basys3Labs.xdc}}
+import_files -fileset constrs_1 {{C:/Vivado project/Basys3Labs.xdc}}
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'TB_Mux_8_to_1' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj TB_Mux_8_to_1_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.srcs/sources_1/new/Decoder_2_to_4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Decoder_2_to_4
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.srcs/sources_1/new/Decoder_3_to_8.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Decoder_3_to_8
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.srcs/sources_1/new/Mux_8_to_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Mux_8_to_1
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.srcs/sim_1/new/TB_Mux_8_to_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity TB_Mux_8_to_1
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/vivadoFS/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto e526c5cbecba410cbb82961f52b00358 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot TB_Mux_8_to_1_behav xil_defaultlib.TB_Mux_8_to_1 -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package synopsys.attributes
+Compiling package ieee.std_logic_misc
+Compiling architecture behavioral of entity xil_defaultlib.Decoder_2_to_4 [decoder_2_to_4_default]
+Compiling architecture behavioral of entity xil_defaultlib.Decoder_3_to_8 [decoder_3_to_8_default]
+Compiling architecture behavioral of entity xil_defaultlib.Mux_8_to_1 [mux_8_to_1_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_mux_8_to_1
+Built simulation snapshot TB_Mux_8_to_1_behav
+
+****** Webtalk v2018.2 (64-bit)
+  **** SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+  **** IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Vivado -notrace
+couldn't read file "C:/Vivado": permission denied
+INFO: [Common 17-206] Exiting Webtalk at Thu Jul 17 22:21:38 2025...
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Vivado project/Lab 4/Lab 4/Lab 4/Lab 4.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "TB_Mux_8_to_1_behav -key {Behavioral:sim_1:Functional:TB_Mux_8_to_1} -tclbatch {TB_Mux_8_to_1.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+source TB_Mux_8_to_1.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'TB_Mux_8_to_1_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 1005.426 ; gain = 14.434
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Jul 17 22:45:55 2025...

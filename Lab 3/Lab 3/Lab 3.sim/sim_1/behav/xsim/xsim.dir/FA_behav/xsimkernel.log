@@ -1,0 +1,4 @@
+Running: xsim.dir/FA_behav/xsimk.exe -simmode gui -wdb FA_behav.wdb -simrunnum 0 -socket 60298
+Design successfully loaded
+Design Loading Memory Usage: 8248 KB (Peak: 8248 KB)
+Design Loading CPU Usage: 15 ms

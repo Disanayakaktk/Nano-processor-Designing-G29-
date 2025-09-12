@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Lab ----2/Lab 2.srcs/sources_1/new/Circuit2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Circuit2
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Lab ----2/Lab 2.srcs/sim_1/new/Circuit2Sim.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Circuit2Sim

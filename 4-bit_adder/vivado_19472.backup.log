@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Thu Jul 17 22:52:56 2025
+# Process ID: 19472
+# Current directory: C:/Vivado project/Nanoprocessor project/Nanoprocessor project/4-bit_adder
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent18456 C:\Vivado project\Nanoprocessor project\Nanoprocessor project\4-bit_adder\4-bit_adder.xpr
+# Log file: C:/Vivado project/Nanoprocessor project/Nanoprocessor project/4-bit_adder/vivado.log
+# Journal file: C:/Vivado project/Nanoprocessor project/Nanoprocessor project/4-bit_adder\vivado.jou
+#-----------------------------------------------------------
+start_guioopen_project {C:/Vivado project/Nanoprocessor project/Nanoprocessor project/4-bit_adder/4-bit_adder.xpr}
+INFO: [Project 1-313] Project file moved from 'C:/Users/acer/Downloads/Nanoprocessor project/4-bit_adder' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Vivado project/Nanoprocessor project/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/vivadoFS/Vivado/2018.2/data/ip'.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/imports/new/FA.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/imports/new/HA.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/new/Mux_8way_4bit.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/new/RCA_4.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/new/ALU_2Mux.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/imports/new/FA.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/imports/new/HA.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/new/Mux_8way_4bit.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/new/RCA_4.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/new/ALU_2Mux.vhd'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'ALU_2Mux_0' generated file not found 'c:/Vivado project/Nanoprocessor project/Users/acer/Downloads/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sim_1/new/TB_RCA_4.vhd'. Please regenerate to continue.
+update_compile_order -fileset sources_1
+open_bd_design {C:/Vivado project/Nanoprocessor project/Nanoprocessor project/4-bit_adder/4-bit_adder.srcsexit
+INFO: [Common 17-206] Exiting Vivado at Thu Jul 17 22:55:30 2025...
+from BD file <C:/Vivado project/Nanoprocessor project/Nanoprocessor project/4-bit_adder/4-bit_adder.srcs/sources_1/bd/design_1/design_1.bd>
+open_bd_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 994.941 ; gain = 82.961
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Jul 17 22:54:43 2025...
