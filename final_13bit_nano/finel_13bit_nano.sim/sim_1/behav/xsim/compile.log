@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/final_13bit_nano/finel_13bit_nano.srcs/sources_1/imports/new/Program_ROM.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Program_ROM
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/final_13bit_nano/finel_13bit_nano.srcs/sim_1/new/TB_Program_ROM.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity TB_Program_ROM

@@ -1,0 +1,96 @@
+----------------------------------------------------------------------------------
+-- Company: 
+-- Engineer: 
+-- 
+-- Create Date: 05/18/2025 11:01:41 AM
+-- Design Name: 
+-- Module Name: RCA4_ALU - Behavioral
+-- Project Name: 
+-- Target Devices: 
+-- Tool Versions: 
+-- Description: 
+-- 
+-- Dependencies: 
+-- 
+-- Revision:
+-- Revision 0.01 - File Created
+-- Additional Comments:
+-- 
+----------------------------------------------------------------------------------
+
+
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+-- Uncomment the following library declaration if using
+-- arithmetic functions with Signed or Unsigned values
+--use IEEE.NUMERIC_STD.ALL;
+
+-- Uncomment the following library declaration if instantiating
+-- any Xilinx leaf cells in this code.
+--library UNISIM;
+--use UNISIM.VComponents.all;
+
+entity RCA4_ALU is
+    Port ( IN_A : in STD_LOGIC_VECTOR (3 downto 0);
+       IN_B : in STD_LOGIC_VECTOR (3 downto 0);
+       C_in : in STD_LOGIC;
+       OUT_SUM : out STD_LOGIC_VECTOR (3 downto 0);
+       Zero : out STD_LOGIC;
+       Carry : out STD_LOGIC);
+end RCA4_ALU;
+
+architecture Behavioral of RCA4_ALU is
+component FA_ALU
+    port(
+    A : in std_logic;
+    B : in std_logic;
+    C_in : in std_logic;
+    S : out std_logic;
+    C_out : out std_logic);
+end component;
+SIGNAL FA0_C, FA1_C, FA2_C, FA3_C : std_logic;
+SIGNAL XA0, XA1, XA2, XA3 : STD_LOGIC;
+SIGNAL SUM : STD_LOGIC_VECTOR (3 downto 0);
+begin
+ ---Get XOR of A---
+   XA0 <= IN_A(0) XOR C_in;
+   XA1 <= IN_A(1) XOR C_in;
+   XA2 <= IN_A(2) XOR C_in;
+   XA3 <= IN_A(3) XOR C_in;
+   
+   FA_ALU_0 : FA_ALU
+       port map(
+           A => XA0,
+           B => IN_B(0),
+           C_in => C_in,
+           S => SUM(0),
+           C_out => FA0_C);
+           
+   FA_ALU_1 : FA_ALU
+       port map(
+           A => XA1,
+           B => IN_B(1),
+           C_in => FA0_C,
+           S => SUM(1),
+           C_out => FA1_C);
+           
+   FA_ALU_2 : FA_ALU
+       port map(
+           A => XA2,
+           B => IN_B(2),
+           C_in => FA1_C,
+           S => SUM(2),
+           C_out => FA2_C);
+           
+   FA_ALU_3 : FA_ALU
+       port map(
+           A => XA3,
+           B => IN_B(3),
+           C_in => FA2_C,
+           S => SUM(3),
+           C_out => Carry);
+   Zero <= NOT(SUM(0) or SUM(1) or SUM(2) or SUM(3));
+   OUT_SUM <= SUM;
+
+end Behavioral;

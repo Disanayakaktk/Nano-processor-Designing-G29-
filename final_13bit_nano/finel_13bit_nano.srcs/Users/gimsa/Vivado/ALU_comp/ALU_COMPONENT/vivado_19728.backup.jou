@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Sun May 18 01:03:57 2025
+# Process ID: 19728
+# Current directory: E:/Vivado/ALU_comp/ALU_COMPONENT
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent19612 E:\Vivado\ALU_comp\ALU_COMPONENT\ALU_COMPONENT.xpr
+# Log file: E:/Vivado/ALU_comp/ALU_COMPONENT/vivado.log
+# Journal file: E:/Vivado/ALU_comp/ALU_COMPONENT\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.xpr
+update_compile_order -fileset sources_1
+launch_runs synth_1 -jobs 4
+wait_on_run synth_1
+launch_simulation
+source TB_RCA_4.tcl
+launch_runs impl_1 -jobs 4
+wait_on_run impl_1
+open_run impl_1
+open_bd_design {E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.srcs/sources_1/bd/design_1/design_1.bd}
+generate_target all [get_files  E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.srcs/sources_1/ip/ALU_2Mux_0/ALU_2Mux_0.xci]
+export_ip_user_files -of_objects  [get_files E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.srcs/sources_1/bd/design_1/design_1.bd] -no_script -reset -force -quiet
+remove_files  E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.srcs/sources_1/bd/design_1/design_1.bd
+generate_target all [get_files  E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.srcs/sources_1/ip/ALU_2Mux_0/ALU_2Mux_0.xci]
+ipx::edit_ip_in_project -upgrade true -name ALU_2Mux_v1_0_project -directory E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.tmp/ALU_2Mux_v1_0_project e:/Vivado/ALU_comp/4-bit_adder/4-bit_adder.srcs/component.xml
+update_compile_order -fileset sources_1
+close_project
+ipx::open_ipxact_file E:/Vivado/ALU_comp/4-bit_adder/4-bit_adder.srcs/component.xml
+set_property core_revision 3 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path e:/Vivado/ALU_comp/4-bit_adder/4-bit_adder.srcs
+export_ip_user_files -of_objects  [get_files E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.srcs/sources_1/ip/ALU_2Mux_0/ALU_2Mux_0.xci] -no_script -reset -force -quiet
+remove_files  -fileset ALU_2Mux_0 E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.srcs/sources_1/ip/ALU_2Mux_0/ALU_2Mux_0.xci
+set_property core_revision 4 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path e:/Vivado/ALU_comp/4-bit_adder/4-bit_adder.srcs
+set_property core_revision 5 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path e:/Vivado/ALU_comp/4-bit_adder/4-bit_adder.srcs
+synth_design -rtl -name rtl_1
+close_sim

@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../finel_13bit_nano.srcs/sources_1/imports/new/Program_ROM.vhd" \
+"../../../../finel_13bit_nano.srcs/sim_1/new/TB_Program_ROM.vhd" \
+
+# Do not sort compile order
+nosort

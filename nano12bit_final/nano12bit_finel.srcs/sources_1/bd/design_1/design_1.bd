@@ -1,0 +1,348 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<bd:repository xmlns:bd="http://www.xilinx.com/bd" bd:BoundaryCRC="0x95C37CF642229D14" bd:device="xc7a35tcpg236-1" bd:isValidated="true" bd:synthFlowMode="Hierarchical" bd:tool_version="2018.1" bd:top="design_1" bd:version="1.00.a">
+
+  <spirit:component xmlns:spirit="http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009">
+    <spirit:vendor>xilinx.com</spirit:vendor>
+    <spirit:library>BlockDiagram</spirit:library>
+    <spirit:name>design_1</spirit:name>
+    <spirit:version>1.00.a</spirit:version>
+    <spirit:parameters>
+      <spirit:parameter>
+        <spirit:name>isTop</spirit:name>
+        <spirit:value spirit:format="bool" spirit:resolve="immediate">true</spirit:value>
+      </spirit:parameter>
+    </spirit:parameters>
+    <spirit:busInterfaces>
+      <spirit:busInterface>
+        <spirit:name>RST.RESET_0</spirit:name>
+        <spirit:displayName>Reset</spirit:displayName>
+        <spirit:description>Reset</spirit:description>
+        <spirit:busType spirit:library="signal" spirit:name="reset" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:abstractionType spirit:library="signal" spirit:name="reset_rtl" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:slave/>
+        <spirit:portMaps>
+          <spirit:portMap>
+            <spirit:logicalPort>
+              <spirit:name>RST</spirit:name>
+            </spirit:logicalPort>
+            <spirit:physicalPort>
+              <spirit:name>Reset_0</spirit:name>
+            </spirit:physicalPort>
+          </spirit:portMap>
+        </spirit:portMaps>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>POLARITY</spirit:name>
+            <spirit:value>ACTIVE_LOW</spirit:value>
+            <spirit:vendorExtensions>
+              <bd:configElementInfos>
+                <bd:configElementInfo bd:valueSource="default"/>
+              </bd:configElementInfos>
+            </spirit:vendorExtensions>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:busInterface>
+      <spirit:busInterface>
+        <spirit:name>CLK.CLK_0</spirit:name>
+        <spirit:displayName>Clk</spirit:displayName>
+        <spirit:description>Clock</spirit:description>
+        <spirit:busType spirit:library="signal" spirit:name="clock" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:abstractionType spirit:library="signal" spirit:name="clock_rtl" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:slave/>
+        <spirit:portMaps>
+          <spirit:portMap>
+            <spirit:logicalPort>
+              <spirit:name>CLK</spirit:name>
+            </spirit:logicalPort>
+            <spirit:physicalPort>
+              <spirit:name>Clk_0</spirit:name>
+            </spirit:physicalPort>
+          </spirit:portMap>
+        </spirit:portMaps>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>FREQ_HZ</spirit:name>
+            <spirit:value>100000000</spirit:value>
+            <spirit:vendorExtensions>
+              <bd:configElementInfos>
+                <bd:configElementInfo bd:valueSource="default"/>
+              </bd:configElementInfos>
+            </spirit:vendorExtensions>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>PHASE</spirit:name>
+            <spirit:value>0.000</spirit:value>
+            <spirit:vendorExtensions>
+              <bd:configElementInfos>
+                <bd:configElementInfo bd:valueSource="default"/>
+              </bd:configElementInfos>
+            </spirit:vendorExtensions>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>CLK_DOMAIN</spirit:name>
+            <spirit:value>design_1_Clk_0</spirit:value>
+            <spirit:vendorExtensions>
+              <bd:configElementInfos>
+                <bd:configElementInfo bd:valueSource="default"/>
+              </bd:configElementInfos>
+            </spirit:vendorExtensions>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>ASSOCIATED_RESET</spirit:name>
+            <spirit:value>Reset_0</spirit:value>
+            <spirit:vendorExtensions>
+              <bd:configElementInfos>
+                <bd:configElementInfo bd:valueSource="default"/>
+              </bd:configElementInfos>
+            </spirit:vendorExtensions>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:busInterface>
+    </spirit:busInterfaces>
+    <spirit:model>
+      <spirit:views>
+        <spirit:view>
+          <spirit:name>BlockDiagram</spirit:name>
+          <spirit:envIdentifier>:vivado.xilinx.com:</spirit:envIdentifier>
+          <spirit:hierarchyRef spirit:library="BlockDiagram" spirit:name="design_1_imp" spirit:vendor="xilinx.com" spirit:version="1.00.a"/>
+        </spirit:view>
+      </spirit:views>
+      <spirit:ports>
+        <spirit:port>
+          <spirit:name>Insruction_0</spirit:name>
+          <spirit:wire>
+            <spirit:direction>in</spirit:direction>
+            <spirit:vector>
+              <spirit:left>11</spirit:left>
+              <spirit:right>0</spirit:right>
+            </spirit:vector>
+          </spirit:wire>
+        </spirit:port>
+        <spirit:port>
+          <spirit:name>OverFlow_0</spirit:name>
+          <spirit:wire>
+            <spirit:direction>out</spirit:direction>
+          </spirit:wire>
+        </spirit:port>
+        <spirit:port>
+          <spirit:name>Zero_0</spirit:name>
+          <spirit:wire>
+            <spirit:direction>out</spirit:direction>
+          </spirit:wire>
+        </spirit:port>
+        <spirit:port>
+          <spirit:name>Reset_0</spirit:name>
+          <spirit:wire>
+            <spirit:direction>in</spirit:direction>
+          </spirit:wire>
+        </spirit:port>
+        <spirit:port>
+          <spirit:name>Instruction_addres_0</spirit:name>
+          <spirit:wire>
+            <spirit:direction>out</spirit:direction>
+            <spirit:vector>
+              <spirit:left>2</spirit:left>
+              <spirit:right>0</spirit:right>
+            </spirit:vector>
+          </spirit:wire>
+        </spirit:port>
+        <spirit:port>
+          <spirit:name>Data_Bus_7_0</spirit:name>
+          <spirit:wire>
+            <spirit:direction>out</spirit:direction>
+            <spirit:vector>
+              <spirit:left>3</spirit:left>
+              <spirit:right>0</spirit:right>
+            </spirit:vector>
+          </spirit:wire>
+        </spirit:port>
+        <spirit:port>
+          <spirit:name>Clk_0</spirit:name>
+          <spirit:wire>
+            <spirit:direction>in</spirit:direction>
+          </spirit:wire>
+        </spirit:port>
+      </spirit:ports>
+    </spirit:model>
+  </spirit:component>
+
+  <spirit:design xmlns:spirit="http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009">
+    <spirit:vendor>xilinx.com</spirit:vendor>
+    <spirit:library>BlockDiagram</spirit:library>
+    <spirit:name>design_1_imp</spirit:name>
+    <spirit:version>1.00.a</spirit:version>
+    <spirit:componentInstances>
+      <spirit:componentInstance>
+        <spirit:instanceName>RegBank_0</spirit:instanceName>
+        <spirit:componentRef spirit:library="user" spirit:name="RegBank" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:configurableElementValues>
+          <spirit:configurableElementValue spirit:referenceId="bd:xciName">design_1_RegBank_0_0</spirit:configurableElementValue>
+        </spirit:configurableElementValues>
+      </spirit:componentInstance>
+      <spirit:componentInstance>
+        <spirit:instanceName>way2_4bit_MUX_0</spirit:instanceName>
+        <spirit:componentRef spirit:library="user" spirit:name="way2_4bit_MUX" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:configurableElementValues>
+          <spirit:configurableElementValue spirit:referenceId="bd:xciName">design_1_way2_4bit_MUX_0_0</spirit:configurableElementValue>
+        </spirit:configurableElementValues>
+      </spirit:componentInstance>
+      <spirit:componentInstance>
+        <spirit:instanceName>Program_counter_0</spirit:instanceName>
+        <spirit:componentRef spirit:library="user" spirit:name="Program_counter" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:configurableElementValues>
+          <spirit:configurableElementValue spirit:referenceId="bd:xciName">design_1_Program_counter_0_0</spirit:configurableElementValue>
+        </spirit:configurableElementValues>
+      </spirit:componentInstance>
+      <spirit:componentInstance>
+        <spirit:instanceName>ALU_FOR12BIT_0</spirit:instanceName>
+        <spirit:componentRef spirit:library="user" spirit:name="ALU_FOR12BIT" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:configurableElementValues>
+          <spirit:configurableElementValue spirit:referenceId="bd:xciName">design_1_ALU_FOR12BIT_0_0</spirit:configurableElementValue>
+        </spirit:configurableElementValues>
+      </spirit:componentInstance>
+      <spirit:componentInstance>
+        <spirit:instanceName>NEW_12BIT_INC_DEC_0</spirit:instanceName>
+        <spirit:componentRef spirit:library="user" spirit:name="NEW_12BIT_INC_DEC" spirit:vendor="xilinx.com" spirit:version="1.0"/>
+        <spirit:configurableElementValues>
+          <spirit:configurableElementValue spirit:referenceId="bd:xciName">design_1_NEW_12BIT_INC_DEC_0_0</spirit:configurableElementValue>
+        </spirit:configurableElementValues>
+      </spirit:componentInstance>
+    </spirit:componentInstances>
+    <spirit:adHocConnections>
+      <spirit:adHocConnection>
+        <spirit:name>way2_4bit_MUX_0_Reg_write_data</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="way2_4bit_MUX_0" spirit:portRef="Reg_write_data"/>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_IN"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>Reset_0_1</spirit:name>
+        <spirit:externalPortReference spirit:portRef="Reset_0"/>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Reset"/>
+        <spirit:internalPortReference spirit:componentRef="Program_counter_0" spirit:portRef="Reset"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>Program_counter_0_Instruction_addres</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="Program_counter_0" spirit:portRef="Instruction_addres"/>
+        <spirit:externalPortReference spirit:portRef="Instruction_addres_0"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_7</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_7"/>
+        <spirit:externalPortReference spirit:portRef="Data_Bus_7_0"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_7"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>Clk_0_1</spirit:name>
+        <spirit:externalPortReference spirit:portRef="Clk_0"/>
+        <spirit:internalPortReference spirit:componentRef="Program_counter_0" spirit:portRef="Clk"/>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Clk"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_0</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_0"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_0"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_1</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_1"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_1"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_Reg_read_EN</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="Reg_read_EN"/>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="RegSel"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_Lord_sel</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="Lord_sel"/>
+        <spirit:internalPortReference spirit:componentRef="way2_4bit_MUX_0" spirit:portRef="Load_sel"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_Imid_val</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="Imid_val"/>
+        <spirit:internalPortReference spirit:componentRef="way2_4bit_MUX_0" spirit:portRef="Imidiate_wal"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_RegA_Sel</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="RegA_Sel"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="RegSel_A"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_RegB_Sel</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="RegB_Sel"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="RegSel_B"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_AddSub_Sel</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="AddSub_Sel"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="C_in"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_Reg_Master_Read_En</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="Reg_Master_Read_En"/>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="En"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_JumpFlag</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="JumpFlag"/>
+        <spirit:internalPortReference spirit:componentRef="Program_counter_0" spirit:portRef="jump_flag"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>NEW_12BIT_INC_DEC_0_JumpAddres</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="JumpAddres"/>
+        <spirit:internalPortReference spirit:componentRef="Program_counter_0" spirit:portRef="jump_address"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>ALU_FOR12BIT_0_RS_Jp</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="RS_Jp"/>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="ChekZero"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>Insruction_0_1</spirit:name>
+        <spirit:externalPortReference spirit:portRef="Insruction_0"/>
+        <spirit:internalPortReference spirit:componentRef="NEW_12BIT_INC_DEC_0" spirit:portRef="Insruction"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_2</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_2"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_2"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_3</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_3"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_3"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_4</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_4"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_4"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_5</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_5"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_5"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>RegBank_0_Data_Bus_6</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="RegBank_0" spirit:portRef="Data_Bus_6"/>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="R_6"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>ALU_FOR12BIT_0_SUM</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="SUM"/>
+        <spirit:internalPortReference spirit:componentRef="way2_4bit_MUX_0" spirit:portRef="ALU_Ans"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>ALU_FOR12BIT_0_OverFlow</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="OverFlow"/>
+        <spirit:externalPortReference spirit:portRef="OverFlow_0"/>
+      </spirit:adHocConnection>
+      <spirit:adHocConnection>
+        <spirit:name>ALU_FOR12BIT_0_Zero</spirit:name>
+        <spirit:internalPortReference spirit:componentRef="ALU_FOR12BIT_0" spirit:portRef="Zero"/>
+        <spirit:externalPortReference spirit:portRef="Zero_0"/>
+      </spirit:adHocConnection>
+    </spirit:adHocConnections>
+  </spirit:design>
+
+</bd:repository>

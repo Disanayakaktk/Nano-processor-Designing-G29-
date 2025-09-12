@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Sat May 17 23:50:13 2025
+# Process ID: 21284
+# Current directory: E:/Vivado/ALU_comp/4-bit_adder
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent10916 E:\Vivado\ALU_comp\4-bit_adder\4-bit_adder.xpr
+# Log file: E:/Vivado/ALU_comp/4-bit_adder/vivado.log
+# Journal file: E:/Vivado/ALU_comp/4-bit_adder\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project E:/Vivado/ALU_comp/4-bit_adder/4-bit_adder.xpr
+update_compile_order -fileset sources_1
+save_project_as ALU_COMPONENT E:/Vivado/ALU_comp/ALU_COMPONENT -force

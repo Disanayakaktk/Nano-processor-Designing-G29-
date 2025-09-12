@@ -1,0 +1,466 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Mon May 26 14:57:21 2025
+# Process ID: 23436
+# Current directory: C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1
+# Command line: vivado.exe -log FINEL_13BIT.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source FINEL_13BIT.tcl -notrace
+# Log file: C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT.vdi
+# Journal file: C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source FINEL_13BIT.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/gimsa/Vivado'.
+WARNING: [IP_Flow 19-3656] If you move the project, the path for repository 'c:/Users/gimsa/Vivado' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1'.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/hevy_software/Vivado/2018.1/data/ip'.
+CRITICAL WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:RCA_4:1.0'. The one found in IP location 'c:/Users/gimsa/Vivado/ALU_comp/4-bit_adder/4-bit_adder.srcs/sources_1/new' will take precedence over the same IP in location c:/Users/gimsa/Vivado/zips/ALU/4-bit_adder/4-bit_adder.srcs/sources_1/new
+CRITICAL WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:ALU:1.0'. The one found in IP location 'c:/Users/gimsa/Vivado/ALU_comp/ALU_NEW_4BIT/ALU_NEW_4BIT.srcs/sources_1' will take precedence over the same IP in location c:/Users/gimsa/Vivado/ALU_comp/ALU_NEW_4BIT/ALU_NEW_4BIT.srcs/sources_1/new
+CRITICAL WARNING: [IP_Flow 19-1663] Duplicate IP found for 'xilinx.com:user:MUX_OVERF:1.0'. The one found in IP location 'c:/Users/gimsa/Vivado/MUX_OVERF/MUX_OVERF.srcs' will take precedence over the same IP in location c:/Users/gimsa/Vivado/MUX_OVERF/MUX_OVERF.srcs/sources_1/new
+Command: link_design -top FINEL_13BIT -part xc7a35tcpg236-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/sources_1/bd/design_1/ip/design_1_ALU_0_1/design_1_ALU_0_1.dcp' for cell 'design_1_0/ALU_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/sources_1/bd/design_1/ip/design_1_COMPARITER_0_0/design_1_COMPARITER_0_0.dcp' for cell 'design_1_0/COMPARITER_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/sources_1/bd/design_1/ip/design_1_Instruction_decorder_0_0/design_1_Instruction_decorder_0_0.dcp' for cell 'design_1_0/Instruction_decorder_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/sources_1/bd/design_1/ip/design_1_MUX_OVERF_0_0/design_1_MUX_OVERF_0_0.dcp' for cell 'design_1_0/MUX_OVERF_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/sources_1/bd/design_1/ip/design_1_Program_counter_0_0/design_1_Program_counter_0_0.dcp' for cell 'design_1_0/Program_counter_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/sources_1/bd/design_1/ip/design_1_RegBank_0_0/design_1_RegBank_0_0.dcp' for cell 'design_1_0/RegBank_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/sources_1/bd/design_1/ip/design_1_way3_4bit_MUX_0_0/design_1_way3_4bit_MUX_0_0.dcp' for cell 'design_1_0/way3_4bit_MUX_0'
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.1
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/constrs_1/imports/finel_13bit_nano/Basys3Labs.xdc]
+Finished Parsing XDC File [C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.srcs/constrs_1/imports/finel_13bit_nano/Basys3Labs.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+17 Infos, 1 Warnings, 3 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:07 ; elapsed = 00:00:11 . Memory (MB): peak = 669.289 ; gain = 331.773
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.773 . Memory (MB): peak = 680.777 ; gain = 11.488
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Starting Logic Optimization Task
+
+Phase 1 Retarget
+WARNING: [Opt 31-155] Driverless net design_1_0/way3_4bit_MUX_0/U0/MUL_Ans[0] is driving LUT input pin I4 which is used by the LUT equation. If the LUT is not removed or a driver added, this warning will become an error. LUT cell name: design_1_0/way3_4bit_MUX_0/U0/Reg_write_data[0]_INST_0
+WARNING: [Opt 31-155] Driverless net design_1_0/way3_4bit_MUX_0/U0/MUL_Ans[1] is driving LUT input pin I4 which is used by the LUT equation. If the LUT is not removed or a driver added, this warning will become an error. LUT cell name: design_1_0/way3_4bit_MUX_0/U0/Reg_write_data[1]_INST_0
+WARNING: [Opt 31-155] Driverless net design_1_0/way3_4bit_MUX_0/U0/MUL_Ans[2] is driving LUT input pin I4 which is used by the LUT equation. If the LUT is not removed or a driver added, this warning will become an error. LUT cell name: design_1_0/way3_4bit_MUX_0/U0/Reg_write_data[2]_INST_0
+WARNING: [Opt 31-155] Driverless net design_1_0/way3_4bit_MUX_0/U0/MUL_Ans[3] is driving LUT input pin I4 which is used by the LUT equation. If the LUT is not removed or a driver added, this warning will become an error. LUT cell name: design_1_0/way3_4bit_MUX_0/U0/Reg_write_data[3]_INST_0
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 1 Retarget | Checksum: 204765ac2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.903 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 0 cells
+
+Phase 2 Constant propagation
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 1 load pin(s).
+Phase 2 Constant propagation | Checksum: 18ad836c4
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.962 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Opt 31-389] Phase Constant propagation created 11 cells and removed 68 cells
+
+Phase 3 Sweep
+Phase 3 Sweep | Checksum: 2283698b8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Opt 31-389] Phase Sweep created 3 cells and removed 0 cells
+
+Phase 4 BUFG optimization
+Phase 4 BUFG optimization | Checksum: 2283698b8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Opt 31-389] Phase BUFG optimization created 0 cells and removed 0 cells
+
+Phase 5 Shift Register Optimization
+Phase 5 Shift Register Optimization | Checksum: 2283698b8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 6 Post Processing Netlist
+Phase 6 Post Processing Netlist | Checksum: 2283698b8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Ending Logic Optimization Task | Checksum: 2283698b8
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 1bac35df7
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.108 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+33 Infos, 5 Warnings, 3 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:12 ; elapsed = 00:00:18 . Memory (MB): peak = 1235.621 ; gain = 566.332
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.224 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT_opt.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file FINEL_13BIT_drc_opted.rpt -pb FINEL_13BIT_drc_opted.pb -rpx FINEL_13BIT_drc_opted.rpx
+Command: report_drc -file FINEL_13BIT_drc_opted.rpt -pb FINEL_13BIT_drc_opted.pb -rpx FINEL_13BIT_drc_opted.rpx
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Coretcl 2-168] The results of DRC are in file C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT_drc_opted.rpt.
+report_drc completed successfully
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+Starting Placer Task
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 155fcfe5a
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.141 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: fa5b6493
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 11af4fe04
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 11af4fe04
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 11af4fe04
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 2 Global Placement
+Phase 2 Global Placement | Checksum: 18b7a8fe3
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 18b7a8fe3
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 599612f5
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 5ca7aadd
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 5ca7aadd
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 3.5 Small Shape Detail Placement
+Phase 3.5 Small Shape Detail Placement | Checksum: 3e54b13c
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 3.6 Re-assign LUT pins
+Phase 3.6 Re-assign LUT pins | Checksum: de1eceeb
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 3.7 Pipeline Register Optimization
+Phase 3.7 Pipeline Register Optimization | Checksum: de1eceeb
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Phase 3 Detail Placement | Checksum: de1eceeb
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 197604f3b
+
+Phase 4.1.1.1 BUFG Insertion
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Place 46-31] BUFG insertion identified 0 candidate nets, 0 success, 0 skipped for placement/routing, 0 skipped for timing, 0 skipped for netlist change reason.
+Phase 4.1.1.1 BUFG Insertion | Checksum: 197604f3b
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Place 30-746] Post Placement Timing Summary WNS=5.113. For the most accurate timing information please run report_timing.
+Phase 4.1.1 Post Placement Optimization | Checksum: 19c2167e0
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Phase 4.1 Post Commit Optimization | Checksum: 19c2167e0
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 19c2167e0
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 4.3 Placer Reporting
+Phase 4.3 Placer Reporting | Checksum: 19c2167e0
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+
+Phase 4.4 Final Placement Cleanup
+Phase 4.4 Final Placement Cleanup | Checksum: 17eb18441
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 17eb18441
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Ending Placer Task | Checksum: d1ece36c
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+54 Infos, 5 Warnings, 3 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT_placed.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_io -file FINEL_13BIT_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.187 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_utilization -file FINEL_13BIT_utilization_placed.rpt -pb FINEL_13BIT_utilization_placed.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.142 . Memory (MB): peak = 1235.621 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_control_sets -verbose -file FINEL_13BIT_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1235.621 ; gain = 0.000
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+Running DRC as a precondition to command route_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 2 CPUs
+Checksum: PlaceDB: be0def05 ConstDB: 0 ShapeSum: 13def467 RouteDB: 0
+
+Phase 1 Build RT Design
+Phase 1 Build RT Design | Checksum: 149ce4d53
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 1327.109 ; gain = 91.488
+Post Restoration Checksum: NetGraph: fe66d017 NumContArr: 4b677d3c Constraints: 0 Timing: 0
+
+Phase 2 Router Initialization
+
+Phase 2.1 Create Timer
+Phase 2.1 Create Timer | Checksum: 149ce4d53
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 1327.109 ; gain = 91.488
+
+Phase 2.2 Fix Topology Constraints
+Phase 2.2 Fix Topology Constraints | Checksum: 149ce4d53
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 1333.109 ; gain = 97.488
+
+Phase 2.3 Pre Route Cleanup
+Phase 2.3 Pre Route Cleanup | Checksum: 149ce4d53
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 1333.109 ; gain = 97.488
+ Number of Nodes with overlaps = 0
+
+Phase 2.4 Update Timing
+Phase 2.4 Update Timing | Checksum: 1e5e9b673
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 1336.906 ; gain = 101.285
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=5.117  | TNS=0.000  | WHS=-0.065 | THS=-0.114 |
+
+Phase 2 Router Initialization | Checksum: 1648eeee7
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 3 Initial Routing
+Phase 3 Initial Routing | Checksum: 1b1a3a5b6
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 4 Rip-up And Reroute
+
+Phase 4.1 Global Iteration 0
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=4.982  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 4.1 Global Iteration 0 | Checksum: 16b2d551f
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 4.2 Global Iteration 1
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=4.982  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 4.2 Global Iteration 1 | Checksum: 266660211
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+Phase 4 Rip-up And Reroute | Checksum: 266660211
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 5 Delay and Skew Optimization
+
+Phase 5.1 Delay CleanUp
+Phase 5.1 Delay CleanUp | Checksum: 266660211
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 5.2 Clock Skew Optimization
+Phase 5.2 Clock Skew Optimization | Checksum: 266660211
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+Phase 5 Delay and Skew Optimization | Checksum: 266660211
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 6 Post Hold Fix
+
+Phase 6.1 Hold Fix Iter
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 1dab45189
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=5.075  | TNS=0.000  | WHS=0.261  | THS=0.000  |
+
+Phase 6.1 Hold Fix Iter | Checksum: 1dab45189
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+Phase 6 Post Hold Fix | Checksum: 1dab45189
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 7 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.0221638 %
+  Global Horizontal Routing Utilization  = 0.0368298 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 7 Route finalize | Checksum: 2050a3380
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1336.906 ; gain = 101.285
+
+Phase 8 Verifying routed nets
+
+ Verification completed successfully
+Phase 8 Verifying routed nets | Checksum: 2050a3380
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1337.172 ; gain = 101.551
+
+Phase 9 Depositing Routes
+Phase 9 Depositing Routes | Checksum: 18977d2ca
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1337.172 ; gain = 101.551
+
+Phase 10 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=5.075  | TNS=0.000  | WHS=0.261  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 10 Post Router Timing | Checksum: 18977d2ca
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1337.172 ; gain = 101.551
+INFO: [Route 35-16] Router Completed Successfully
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 1337.172 ; gain = 101.551
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+72 Infos, 5 Warnings, 3 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:21 . Memory (MB): peak = 1337.172 ; gain = 101.551
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 1337.172 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT_routed.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file FINEL_13BIT_drc_routed.rpt -pb FINEL_13BIT_drc_routed.pb -rpx FINEL_13BIT_drc_routed.rpx
+Command: report_drc -file FINEL_13BIT_drc_routed.rpt -pb FINEL_13BIT_drc_routed.pb -rpx FINEL_13BIT_drc_routed.rpx
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Coretcl 2-168] The results of DRC are in file C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT_drc_routed.rpt.
+report_drc completed successfully
+INFO: [runtcl-4] Executing : report_methodology -file FINEL_13BIT_methodology_drc_routed.rpt -pb FINEL_13BIT_methodology_drc_routed.pb -rpx FINEL_13BIT_methodology_drc_routed.rpx
+Command: report_methodology -file FINEL_13BIT_methodology_drc_routed.rpt -pb FINEL_13BIT_methodology_drc_routed.pb -rpx FINEL_13BIT_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Coretcl 2-1520] The results of Report Methodology are in file C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT_methodology_drc_routed.rpt.
+report_methodology completed successfully
+INFO: [runtcl-4] Executing : report_power -file FINEL_13BIT_power_routed.rpt -pb FINEL_13BIT_power_summary_routed.pb -rpx FINEL_13BIT_power_routed.rpx
+Command: report_power -file FINEL_13BIT_power_routed.rpt -pb FINEL_13BIT_power_summary_routed.pb -rpx FINEL_13BIT_power_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+84 Infos, 5 Warnings, 3 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+INFO: [runtcl-4] Executing : report_route_status -file FINEL_13BIT_route_status.rpt -pb FINEL_13BIT_route_status.pb
+INFO: [runtcl-4] Executing : report_timing_summary -max_paths 10 -file FINEL_13BIT_timing_summary_routed.rpt -pb FINEL_13BIT_timing_summary_routed.pb -rpx FINEL_13BIT_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max, Timing Stage: Requireds.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [runtcl-4] Executing : report_incremental_reuse -file FINEL_13BIT_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-545] No incremental reuse to report, no incremental placement and routing data was found.
+INFO: [runtcl-4] Executing : report_clock_utilization -file FINEL_13BIT_clock_utilization_routed.rpt
+INFO: [runtcl-4] Executing : report_bus_skew -warn_on_violation -file route_report_bus_skew_0.rpt -rpx route_report_bus_skew_0.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max, Timing Stage: Requireds.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Common 17-206] Exiting Vivado at Mon May 26 14:58:42 2025...

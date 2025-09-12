@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Mon May 26 14:57:21 2025
+# Process ID: 23436
+# Current directory: C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1
+# Command line: vivado.exe -log FINEL_13BIT.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source FINEL_13BIT.tcl -notrace
+# Log file: C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1/FINEL_13BIT.vdi
+# Journal file: C:/Users/gimsa/Vivado/finel_13bit_nano/finel_13bit_nano.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source FINEL_13BIT.tcl -notrace

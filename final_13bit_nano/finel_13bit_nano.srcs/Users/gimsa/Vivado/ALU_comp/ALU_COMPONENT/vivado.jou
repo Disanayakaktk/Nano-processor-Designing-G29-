@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Sun May 18 20:34:51 2025
+# Process ID: 26676
+# Current directory: E:/Vivado/ALU_comp/ALU_COMPONENT
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent28584 E:\Vivado\ALU_comp\ALU_COMPONENT\ALU_COMPONENT.xpr
+# Log file: E:/Vivado/ALU_comp/ALU_COMPONENT/vivado.log
+# Journal file: E:/Vivado/ALU_comp/ALU_COMPONENT\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project E:/Vivado/ALU_comp/ALU_COMPONENT/ALU_COMPONENT.xpr
+update_compile_order -fileset sources_1

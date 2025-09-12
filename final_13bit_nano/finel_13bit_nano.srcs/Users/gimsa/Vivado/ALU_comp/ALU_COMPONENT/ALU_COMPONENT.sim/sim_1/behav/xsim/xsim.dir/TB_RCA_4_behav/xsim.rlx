@@ -1,0 +1,12 @@
+
+{ 
+    crc :  4257207104324318432  , 
+    ccp_crc :  0  , 
+    cmdline : " -wto 40a88e76c22b4317a4f39030fc9a2883 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip -L xpm --snapshot TB_RCA_4_behav xil_defaultlib.TB_RCA_4" , 
+    buildDate : "Apr  4 2018" , 
+    buildTime : "19:30:32" , 
+    linkCmd : "D:\\hevy_software\\Vivado\\2018.1\\data\\..\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin\\gcc.exe -Wa,-W  -O -Wl,--stack,104857600 -o \"xsim.dir/TB_RCA_4_behav/xsimk.exe\"   \"xsim.dir/TB_RCA_4_behav/obj/xsim_0.win64.obj\" \"xsim.dir/TB_RCA_4_behav/obj/xsim_1.win64.obj\" \"D:\\hevy_software\\Vivado\\2018.1\\lib\\win64.o\\\\librdi_simulator_kernel.dll\"  \"D:\\hevy_software\\Vivado\\2018.1\\lib\\win64.o\\\\librdi_simbridge_kernel.dll\"" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 

@@ -1,0 +1,460 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Mon May 26 14:33:25 2025" VIVADOVERSION="2018.1">
+
+  <SYSTEMINFO ARCH="artix7" BOARD="digilentinc.com:basys3:part0:1.2" DEVICE="7a35t" NAME="design_1" PACKAGE="cpg236" SPEEDGRADE="-1"/>
+
+  <EXTERNALPORTS>
+    <PORT DIR="I" LEFT="12" NAME="Insruction_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Insruction_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Insruction"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="Reset_0" SIGIS="rst" SIGNAME="External_Ports_Reset_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Program_counter_0" PORT="Reset"/>
+        <CONNECTION INSTANCE="RegBank_0" PORT="Reset"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="Clk_0" SIGIS="clk" SIGNAME="External_Ports_Clk_0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="RegBank_0" PORT="Clk"/>
+        <CONNECTION INSTANCE="Program_counter_0" PORT="Clk"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="OVERFLOW_0" SIGIS="undef" SIGNAME="MUX_OVERF_0_OVERFLOW">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_OVERF_0" PORT="OVERFLOW"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="ZEROO_0" SIGIS="undef" SIGNAME="MUX_OVERF_0_ZEROO">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="MUX_OVERF_0" PORT="ZEROO"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="2" NAME="Instruction_addres_0" RIGHT="0" SIGIS="undef" SIGNAME="Program_counter_0_Instruction_addres">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="Program_counter_0" PORT="Instruction_addres"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="COM_WORKING_0" SIGIS="undef" SIGNAME="COMPARITER_0_COM_WORKING">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="COMPARITER_0" PORT="COM_WORKING"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="LOGIC_0" SIGIS="undef" SIGNAME="COMPARITER_0_LOGIC">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="COMPARITER_0" PORT="LOGIC"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="3" NAME="Data_Bus_7_0" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_7">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_7"/>
+      </CONNECTIONS>
+    </PORT>
+  </EXTERNALPORTS>
+
+  <EXTERNALINTERFACES/>
+
+  <MODULES>
+    <MODULE FULLNAME="/ALU_0" HWVERSION="1.0" INSTANCE="ALU_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="ALU" VLNV="xilinx.com:user:ALU:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_1_ALU_0_1"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" LEFT="3" NAME="R_0" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="R_1" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="R_2" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="R_3" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_3">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_3"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="R_4" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_4">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_4"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="R_5" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_5">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_5"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="R_6" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_6">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_6"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="R_7" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_7">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_Bus_7"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="RegSel_A" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_RegA_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="RegA_Sel"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="RegSel_B" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_RegB_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="RegB_Sel"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="C_in" SIGIS="undef" SIGNAME="Instruction_decorder_0_AddSub_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="AddSub_Sel"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="SUM" RIGHT="0" SIGIS="undef" SIGNAME="ALU_0_SUM">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="COMPARITER_0" PORT="ALU_ANS"/>
+            <CONNECTION INSTANCE="way3_4bit_MUX_0" PORT="ALU_Ans"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="ans_mul" RIGHT="0" SIGIS="undef" SIGNAME="ALU_0_ans_mul">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="way3_4bit_MUX_0" PORT="MUL_Ans"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="OverFlow" SIGIS="undef" SIGNAME="ALU_0_OverFlow">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="MUX_OVERF_0" PORT="ALU_OVERF"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="OverFlow_mul" SIGIS="undef" SIGNAME="ALU_0_OverFlow_mul">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="MUX_OVERF_0" PORT="MUL_OVERF"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="Zero" SIGIS="undef" SIGNAME="ALU_0_Zero">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="MUX_OVERF_0" PORT="ALU_ZERO"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="Zero_mul" SIGIS="undef" SIGNAME="ALU_0_Zero_mul">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="MUX_OVERF_0" PORT="MUL_ZERO"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="RS_Jp" RIGHT="0" SIGIS="undef" SIGNAME="ALU_0_RS_Jp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="ChekZero"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE FULLNAME="/COMPARITER_0" HWVERSION="1.0" INSTANCE="COMPARITER_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="COMPARITER" VLNV="xilinx.com:user:COMPARITER:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_1_COMPARITER_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" LEFT="3" NAME="ALU_ANS" RIGHT="0" SIGIS="undef" SIGNAME="ALU_0_SUM">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="SUM"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="COM_EN" SIGIS="undef" SIGNAME="Instruction_decorder_0_Comp_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Comp_Sel"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="COM_WORKING" SIGIS="undef" SIGNAME="COMPARITER_0_COM_WORKING">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="COM_WORKING_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="LOGIC" SIGIS="undef" SIGNAME="COMPARITER_0_LOGIC">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="LOGIC_0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE FULLNAME="/Instruction_decorder_0" HWVERSION="1.0" INSTANCE="Instruction_decorder_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="Instruction_decorder" VLNV="xilinx.com:user:Instruction_decorder:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_1_Instruction_decorder_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="O" LEFT="2" NAME="Reg_read_EN" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_Reg_read_EN">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="RegSel"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="Lord_sel" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_Lord_sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="way3_4bit_MUX_0" PORT="Load_sel"/>
+            <CONNECTION INSTANCE="MUX_OVERF_0" PORT="LORD"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Imid_val" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_Imid_val">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="way3_4bit_MUX_0" PORT="Imidiate_wal"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="2" NAME="RegA_Sel" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_RegA_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="RegSel_A"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="2" NAME="RegB_Sel" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_RegB_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="RegSel_B"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="AddSub_Sel" SIGIS="undef" SIGNAME="Instruction_decorder_0_AddSub_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="C_in"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="Comp_Sel" SIGIS="undef" SIGNAME="Instruction_decorder_0_Comp_Sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="COMPARITER_0" PORT="COM_EN"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="Reg_Master_Read_En" SIGIS="undef" SIGNAME="Instruction_decorder_0_Reg_Master_Read_En">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="En"/>
+            <CONNECTION INSTANCE="MUX_OVERF_0" PORT="REG_READ"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="ChekZero" RIGHT="0" SIGIS="undef" SIGNAME="ALU_0_RS_Jp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="RS_Jp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="12" NAME="Insruction" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Insruction_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Insruction_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="JumpFlag" SIGIS="undef" SIGNAME="Instruction_decorder_0_JumpFlag">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Program_counter_0" PORT="jump_flag"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="2" NAME="JumpAddres" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_JumpAddres">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Program_counter_0" PORT="jump_address"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE FULLNAME="/MUX_OVERF_0" HWVERSION="1.0" INSTANCE="MUX_OVERF_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="MUX_OVERF" VLNV="xilinx.com:user:MUX_OVERF:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_1_MUX_OVERF_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="REG_READ" SIGIS="undef" SIGNAME="Instruction_decorder_0_Reg_Master_Read_En">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Reg_Master_Read_En"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="LORD" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_Lord_sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Lord_sel"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="ALU_OVERF" SIGIS="undef" SIGNAME="ALU_0_OverFlow">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="OverFlow"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="MUL_OVERF" SIGIS="undef" SIGNAME="ALU_0_OverFlow_mul">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="OverFlow_mul"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="ALU_ZERO" SIGIS="undef" SIGNAME="ALU_0_Zero">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="Zero"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="MUL_ZERO" SIGIS="undef" SIGNAME="ALU_0_Zero_mul">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="Zero_mul"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="OVERFLOW" SIGIS="undef" SIGNAME="MUX_OVERF_0_OVERFLOW">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="OVERFLOW_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="ZEROO" SIGIS="undef" SIGNAME="MUX_OVERF_0_ZEROO">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="ZEROO_0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE FULLNAME="/Program_counter_0" HWVERSION="1.0" INSTANCE="Program_counter_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="Program_counter" VLNV="xilinx.com:user:Program_counter:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_1_Program_counter_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="O" LEFT="2" NAME="Instruction_addres" RIGHT="0" SIGIS="undef" SIGNAME="Program_counter_0_Instruction_addres">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Instruction_addres_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="Clk" SIGIS="clk" SIGNAME="External_Ports_Clk_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Clk_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="jump_flag" SIGIS="undef" SIGNAME="Instruction_decorder_0_JumpFlag">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="JumpFlag"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="jump_address" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_JumpAddres">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="JumpAddres"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="Reset" SIGIS="rst" SIGNAME="External_Ports_Reset_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Reset_0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE FULLNAME="/RegBank_0" HWVERSION="1.0" INSTANCE="RegBank_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="RegBank" VLNV="xilinx.com:user:RegBank:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_1_RegBank_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" LEFT="2" NAME="RegSel" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_Reg_read_EN">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Reg_read_EN"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="Clk" SIGIS="clk" SIGNAME="External_Ports_Clk_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Clk_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="En" SIGIS="undef" SIGNAME="Instruction_decorder_0_Reg_Master_Read_En">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Reg_Master_Read_En"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="Reset" SIGIS="rst" SIGNAME="External_Ports_Reset_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Reset_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="Data_IN" RIGHT="0" SIGIS="undef" SIGNAME="way3_4bit_MUX_0_Reg_write_data">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="way3_4bit_MUX_0" PORT="Reg_write_data"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_0" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_1" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_2" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_3" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_3">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_3"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_4" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_4">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_4"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_5" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_5">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_5"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_6" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_6">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_6"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Data_Bus_7" RIGHT="0" SIGIS="undef" SIGNAME="RegBank_0_Data_Bus_7">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="Data_Bus_7_0"/>
+            <CONNECTION INSTANCE="ALU_0" PORT="R_7"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE FULLNAME="/way3_4bit_MUX_0" HWVERSION="1.0" INSTANCE="way3_4bit_MUX_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="way3_4bit_MUX" VLNV="xilinx.com:user:way3_4bit_MUX:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_1_way3_4bit_MUX_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" LEFT="3" NAME="Imidiate_wal" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_Imid_val">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Imid_val"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="ALU_Ans" RIGHT="0" SIGIS="undef" SIGNAME="ALU_0_SUM">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="SUM"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="MUL_Ans" RIGHT="0" SIGIS="undef" SIGNAME="ALU_0_ans_mul">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ALU_0" PORT="ans_mul"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="Load_sel" RIGHT="0" SIGIS="undef" SIGNAME="Instruction_decorder_0_Lord_sel">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="Instruction_decorder_0" PORT="Lord_sel"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="Reg_write_data" RIGHT="0" SIGIS="undef" SIGNAME="way3_4bit_MUX_0_Reg_write_data">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="RegBank_0" PORT="Data_IN"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+  </MODULES>
+
+</EDKSYSTEM>

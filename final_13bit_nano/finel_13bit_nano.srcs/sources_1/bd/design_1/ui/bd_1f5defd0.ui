@@ -1,0 +1,58 @@
+{
+   ExpandedHierarchyInLayout: "",
+   guistr: "# # String gsaved with Nlview 6.8.5  2018-01-30 bk=1.4354 VDI=40 GEI=35 GUI=JA:1.6 non-TLS
+#  -string -flagsOSRD
+preplace port OVERFLOW_0 -pg 1 -y -400 -defaultsOSRD
+preplace port Clk_0 -pg 1 -y -640 -defaultsOSRD
+preplace port COM_WORKING_0 -pg 1 -y -680 -defaultsOSRD
+preplace port LOGIC_0 -pg 1 -y -660 -defaultsOSRD
+preplace port ZEROO_0 -pg 1 -y -380 -defaultsOSRD
+preplace port Reset_0 -pg 1 -y -610 -defaultsOSRD
+preplace portBus Data_Bus_7_0 -pg 1 -y -550 -defaultsOSRD
+preplace portBus Insruction_0 -pg 1 -y -230 -defaultsOSRD
+preplace portBus Instruction_addres_0 -pg 1 -y -360 -defaultsOSRD
+preplace inst COMPARITER_0 -pg 1 -lvl 4 -y -670 -defaultsOSRD
+preplace inst MUX_OVERF_0 -pg 1 -lvl 5 -y -390 -defaultsOSRD
+preplace inst ALU_0 -pg 1 -lvl 4 -y -290 -defaultsOSRD
+preplace inst RegBank_0 -pg 1 -lvl 3 -y -620 -defaultsOSRD
+preplace inst Program_counter_0 -pg 1 -lvl 1 -y -360 -defaultsOSRD
+preplace inst Instruction_decorder_0 -pg 1 -lvl 2 -y -230 -defaultsOSRD
+preplace inst way3_4bit_MUX_0 -pg 1 -lvl 2 -y -510 -defaultsOSRD
+preplace netloc MUX_OVERF_0_OVERFLOW 1 5 1 N
+preplace netloc Instruction_decorder_0_JumpFlag 1 0 3 30 -80 N -80 1100
+preplace netloc Instruction_decorder_0_RegB_Sel 1 2 2 NJ -240 1400
+preplace netloc way3_4bit_MUX_0_Reg_write_data 1 2 1 1100
+preplace netloc COMPARITER_0_COM_WORKING 1 4 2 NJ -680 NJ
+preplace netloc RegBank_0_Data_Bus_0 1 3 1 1480
+preplace netloc Program_counter_0_Instruction_addres 1 1 5 730J -390 NJ -390 1430J -500 NJ -500 2120J
+preplace netloc ALU_0_Zero 1 4 1 1870
+preplace netloc ALU_0_OverFlow_mul 1 4 1 1860
+preplace netloc RegBank_0_Data_Bus_1 1 3 1 1470
+preplace netloc COMPARITER_0_LOGIC 1 4 2 NJ -660 NJ
+preplace netloc RegBank_0_Data_Bus_2 1 3 1 1460
+preplace netloc Instruction_decorder_0_Comp_Sel 1 2 2 1090 -750 1490
+preplace netloc Instruction_decorder_0_AddSub_Sel 1 2 2 NJ -220 1390
+preplace netloc RegBank_0_Data_Bus_3 1 3 1 1440
+preplace netloc Instruction_decorder_0_JumpAddres 1 0 3 40 -70 NJ -70 1060
+preplace netloc ALU_0_Zero_mul 1 4 1 1880
+preplace netloc ALU_0_ans_mul 1 1 4 730 -600 1080J -490 NJ -490 1840
+preplace netloc RegBank_0_Data_Bus_4 1 3 1 1420
+preplace netloc Instruction_decorder_0_RegA_Sel 1 2 2 NJ -260 1420
+preplace netloc Instruction_decorder_0_Imid_val 1 1 2 720 -400 1060
+preplace netloc RegBank_0_Data_Bus_5 1 3 1 1400
+preplace netloc ALU_0_OverFlow 1 4 1 1850
+preplace netloc RegBank_0_Data_Bus_6 1 3 1 1390
+preplace netloc ALU_0_SUM 1 1 4 740 -420 N -420 1410 -470 1830
+preplace netloc Instruction_decorder_0_Reg_read_EN 1 2 1 1070
+preplace netloc RegBank_0_Data_Bus_7 1 3 3 1450J -550 NJ -550 NJ
+preplace netloc MUX_OVERF_0_ZEROO 1 5 1 N
+preplace netloc Insruction_0_1 1 0 2 20J -220 NJ
+preplace netloc Clk_0_1 1 0 3 40 -640 N -640 N
+preplace netloc Instruction_decorder_0_Lord_sel 1 1 4 750 -410 1120 -460 N -460 1870
+preplace netloc ALU_0_RS_Jp 1 1 4 750J -60 NJ -60 NJ -60 1830
+preplace netloc Reset_0_1 1 0 3 20 -610 N -610 1100
+preplace netloc Instruction_decorder_0_Reg_Master_Read_En 1 2 3 1110 -450 N -450 1850
+levelinfo -pg 1 0 560 910 1260 1690 2000 2140 -top -920 -bot 300
+",
+}
+

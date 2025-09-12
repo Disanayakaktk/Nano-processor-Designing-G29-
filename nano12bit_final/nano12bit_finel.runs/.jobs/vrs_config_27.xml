@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="design_1_bit12_inc_decoder_0_0_synth_1" LaunchDir="E:/Vivado/nano12bit_final/nano12bit_finel.runs/design_1_bit12_inc_decoder_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_ALU_FOR12BIT_0_0_synth_1" LaunchDir="E:/Vivado/nano12bit_final/nano12bit_finel.runs/design_1_ALU_FOR12BIT_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+</Runs>
+

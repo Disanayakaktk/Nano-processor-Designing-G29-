@@ -1,0 +1,60 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/Decoder_2_to_4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Decoder_2_to_4
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/Decoder_3_to_8.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Decoder_3_to_8
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/Reg.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Reg
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/RegBank.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity RegBank
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_RegBank_0_0/sim/design_1_RegBank_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_RegBank_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/Vivado/program_c/EXTRA_COMPONENTS/EXTRA_COMPONENTS.srcs/sources_1/new/way2_4bit_MUX.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity way2_4bit_MUX
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_way2_4bit_MUX_0_0/sim/design_1_way2_4bit_MUX_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_way2_4bit_MUX_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/D_FF.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity D_FF
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/FA.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity FA
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/HA.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity HA
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/Program_Counter.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Program_counter
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/RCA_4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity RCA_4
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/Three_Bit_adder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Three_Bit_adder
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/Two_Three_MUX.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Two_Three_MUX
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/MY_ONE.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity MY_ONE
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_Program_counter_0_0/sim/design_1_Program_counter_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_Program_counter_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/sim/design_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/FA_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity FA_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/HA_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity HA_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/Mux_8way_4bit_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Mux_8way_4bit_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/RCA4_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity RCA4_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/new/ALU_FOR12BIT.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity ALU_FOR12BIT
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_ALU_FOR12BIT_0_0/sim/design_1_ALU_FOR12BIT_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_ALU_FOR12BIT_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/NEW_12bit_inc_decoder/NEW_12bit_inc_decoder.srcs/sources_1/new/NEW_12BIT_INC_DEC.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity NEW_12BIT_INC_DEC
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_NEW_12BIT_INC_DEC_0_0/sim/design_1_NEW_12BIT_INC_DEC_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_NEW_12BIT_INC_DEC_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/new/FINEL.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity FINEL
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/imports/Vivado/LUT_16_7.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity LUT_16_7
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/imports/new/Program_ROM.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Program_ROM
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/imports/new/Slow_Clk.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Slow_Clk
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sim_1/new/TB_FINEL.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity TB_FINEL

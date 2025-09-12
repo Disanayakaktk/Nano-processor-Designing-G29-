@@ -1,0 +1,46 @@
+{
+   ExpandedHierarchyInLayout: "",
+   guistr: "# # String gsaved with Nlview 6.8.5  2018-01-30 bk=1.4354 VDI=40 GEI=35 GUI=JA:1.6 non-TLS-threadsafe
+#  -string -flagsOSRD
+preplace port Zero_0 -pg 1 -y -280 -defaultsOSRD
+preplace port Clk_0 -pg 1 -y -690 -defaultsOSRD
+preplace port Reset_0 -pg 1 -y -640 -defaultsOSRD
+preplace port OverFlow_0 -pg 1 -y -300 -defaultsOSRD
+preplace portBus Data_Bus_7_0 -pg 1 -y -590 -defaultsOSRD
+preplace portBus Insruction_0 -pg 1 -y -250 -defaultsOSRD
+preplace portBus Instruction_addres_0 -pg 1 -y -650 -defaultsOSRD
+preplace inst NEW_12BIT_INC_DEC_0 -pg 1 -lvl 1 -y -380 -defaultsOSRD
+preplace inst ALU_FOR12BIT_0 -pg 1 -lvl 3 -y -310 -defaultsOSRD
+preplace inst RegBank_0 -pg 1 -lvl 3 -y -660 -defaultsOSRD
+preplace inst way2_4bit_MUX_0 -pg 1 -lvl 2 -y -500 -defaultsOSRD
+preplace inst Program_counter_0 -pg 1 -lvl 1 -y -660 -defaultsOSRD
+preplace netloc ALU_FOR12BIT_0_Zero 1 3 1 860
+preplace netloc ALU_FOR12BIT_0_RS_Jp 1 0 4 -550 -820 NJ -820 NJ -820 850
+preplace netloc NEW_12BIT_INC_DEC_0_Reg_read_EN 1 1 2 80 -700 NJ
+preplace netloc RegBank_0_Data_Bus_0 1 2 2 500 -800 830
+preplace netloc NEW_12BIT_INC_DEC_0_RegB_Sel 1 1 2 NJ -380 440
+preplace netloc NEW_12BIT_INC_DEC_0_RegA_Sel 1 1 2 NJ -400 450
+preplace netloc NEW_12BIT_INC_DEC_0_Imid_val 1 1 1 110
+preplace netloc RegBank_0_Data_Bus_1 1 2 2 530 -490 830
+preplace netloc Program_counter_0_Instruction_addres 1 1 3 90J -650 460J -530 870J
+preplace netloc RegBank_0_Data_Bus_2 1 2 2 470 -790 790
+preplace netloc ALU_FOR12BIT_0_SUM 1 1 3 120 -810 NJ -810 840
+preplace netloc RegBank_0_Data_Bus_3 1 2 2 480 -520 800
+preplace netloc RegBank_0_Data_Bus_4 1 2 2 490 -510 790
+preplace netloc RegBank_0_Data_Bus_5 1 2 2 510 -480 820
+preplace netloc NEW_12BIT_INC_DEC_0_Reg_Master_Read_En 1 1 2 100 -660 NJ
+preplace netloc way2_4bit_MUX_0_Reg_write_data 1 2 1 450
+preplace netloc RegBank_0_Data_Bus_6 1 2 2 520 -470 810
+preplace netloc NEW_12BIT_INC_DEC_0_AddSub_Sel 1 1 2 NJ -360 430
+preplace netloc RegBank_0_Data_Bus_7 1 2 2 460 -500 860J
+preplace netloc ALU_FOR12BIT_0_OverFlow 1 3 1 870
+preplace netloc Insruction_0_1 1 0 1 -550
+preplace netloc NEW_12BIT_INC_DEC_0_Lord_sel 1 1 1 120
+preplace netloc Clk_0_1 1 0 3 -560J -750 N -750 460
+preplace netloc NEW_12BIT_INC_DEC_0_JumpAddres 1 0 2 -530 -530 70
+preplace netloc NEW_12BIT_INC_DEC_0_JumpFlag 1 0 2 -540 -520 60
+preplace netloc Reset_0_1 1 0 3 -560J -570 90J -640 NJ
+levelinfo -pg 1 -580 -100 280 660 1060 -top -1070 -bot 460
+",
+}
+0

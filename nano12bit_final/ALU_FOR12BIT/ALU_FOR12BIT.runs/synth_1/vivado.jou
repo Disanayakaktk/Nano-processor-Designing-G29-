@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Sun Jun  1 04:06:09 2025
+# Process ID: 14132
+# Current directory: E:/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.runs/synth_1
+# Command line: vivado.exe -log ALU_FOR12BIT.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ALU_FOR12BIT.tcl
+# Log file: E:/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.runs/synth_1/ALU_FOR12BIT.vds
+# Journal file: E:/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source ALU_FOR12BIT.tcl -notrace

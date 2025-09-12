@@ -1,0 +1,1 @@
+--relax --debug typical --mt auto -L xil_defaultlib -L secureip -L xpm --snapshot ALU_2Mux_0 xil_defaultlib.ALU_2Mux_0 -log elaborate.log

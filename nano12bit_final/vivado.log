@@ -1,0 +1,193 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Fri Sep 12 11:31:22 2025
+# Process ID: 16452
+# Current directory: C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent5216 C:\Vivado project\Nano-processor-Designing-G29-\nano12bit_final\nano12bit_final\nano12bit_finel.xpr
+# Log file: C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/vivado.log
+# Journal file: C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.xpr}
+INFO: [Project 1-313] Project file moved from 'E:/Vivado/nano12bit_final' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Vivado project/Nano-processor-Designing-G29-'.
+WARNING: [IP_Flow 19-3656] If you move the project, the path for repository 'c:/Vivado project/Nano-processor-Designing-G29-' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'c:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final'.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/vivadoFS/Vivado/2018.2/data/ip'.
+CRITICAL WARNING: [IP_Flow 19-1663] Duplicate IP found for 'Tharindu_Disanayaka:user:FA:1.0'. The one found in IP location 'c:/Vivado project/Nano-processor-Designing-G29-/Lab 3' will take precedence over the same IP in locations: 
+   c:/Vivado project/Nano-processor-Designing-G29-/Lab 3/Lab 3
+   c:/Vivado project/Nano-processor-Designing-G29-/Lab 3/Lab 3/xgui
+   c:/Vivado project/Nano-processor-Designing-G29-/Lab 3/xgui
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'design_1.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+design_1_RegBank_0_0
+design_1_way2_4bit_MUX_0_0
+design_1_Program_counter_0_0
+design_1_NEW_12BIT_INC_DEC_0_0
+
+INFO: [Project 1-230] Project 'nano12bit_finel.xpr' upgraded for this version of Vivado.
+open_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 911.719 ; gain = 168.543
+report_ip_status -name ip_status 
+update_compile_order -fileset sources_1
+launch_simulation
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/vivadoFS/Vivado/2018.2/data/xsim/xsim.ini' copied to run dir:'C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'TB_FINEL' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj TB_FINEL_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/Decoder_2_to_4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Decoder_2_to_4
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/Decoder_3_to_8.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Decoder_3_to_8
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/Reg.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Reg
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/Nano register bank/Nano register bank.srcs/sources_1/new/RegBank.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity RegBank
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_RegBank_0_0/sim/design_1_RegBank_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_RegBank_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/Vivado/program_c/EXTRA_COMPONENTS/EXTRA_COMPONENTS.srcs/sources_1/new/way2_4bit_MUX.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity way2_4bit_MUX
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_way2_4bit_MUX_0_0/sim/design_1_way2_4bit_MUX_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_way2_4bit_MUX_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/D_FF.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity D_FF
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/FA.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity FA
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/HA.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity HA
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/Program_Counter.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Program_counter
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/imports/new/RCA_4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity RCA_4
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/Three_Bit_adder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Three_Bit_adder
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/Two_Three_MUX.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Two_Three_MUX
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/bd/Vivado/program_c/My.srcs/sources_1/new/MY_ONE.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity MY_ONE
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_Program_counter_0_0/sim/design_1_Program_counter_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_Program_counter_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/sim/design_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/FA_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity FA_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/HA_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity HA_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/Mux_8way_4bit_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Mux_8way_4bit_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/imports/new/RCA4_ALU.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity RCA4_ALU
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/nano12bit_final/ALU_FOR12BIT/ALU_FOR12BIT.srcs/sources_1/new/ALU_FOR12BIT.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity ALU_FOR12BIT
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_ALU_FOR12BIT_0_0/sim/design_1_ALU_FOR12BIT_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_ALU_FOR12BIT_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/Vivado/NEW_12bit_inc_decoder/NEW_12bit_inc_decoder.srcs/sources_1/new/NEW_12BIT_INC_DEC.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity NEW_12BIT_INC_DEC
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.ip_user_files/bd/design_1/ip/design_1_NEW_12BIT_INC_DEC_0_0/sim/design_1_NEW_12BIT_INC_DEC_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity design_1_NEW_12BIT_INC_DEC_0_0
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/new/FINEL.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity FINEL
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/imports/Vivado/LUT_16_7.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity LUT_16_7
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/imports/new/Program_ROM.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Program_ROM
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sources_1/imports/new/Slow_Clk.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity Slow_Clk
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.srcs/sim_1/new/TB_FINEL.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity TB_FINEL
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 930.945 ; gain = 0.000
+INFO: [USF-XSim-69] 'compile' step finished in '6' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/vivadoFS/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 4509f237578d4f58b4f2c50722ae70a3 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip -L xpm --snapshot TB_FINEL_behav xil_defaultlib.TB_FINEL -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package unisim.vcomponents
+Compiling architecture behavioral of entity xil_defaultlib.Slow_Clk [slow_clk_default]
+Compiling architecture behavioral of entity xil_defaultlib.Program_ROM [program_rom_default]
+Compiling architecture behavioral of entity xil_defaultlib.Mux_8way_4bit_ALU [mux_8way_4bit_alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.HA_ALU [ha_alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.FA_ALU [fa_alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.RCA4_ALU [rca4_alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.ALU_FOR12BIT [alu_for12bit_default]
+Compiling architecture design_1_alu_for12bit_0_0_arch of entity xil_defaultlib.design_1_ALU_FOR12BIT_0_0 [design_1_alu_for12bit_0_0_defaul...]
+Compiling architecture behavioral of entity xil_defaultlib.NEW_12BIT_INC_DEC [new_12bit_inc_dec_default]
+Compiling architecture design_1_new_12bit_inc_dec_0_0_arch of entity xil_defaultlib.design_1_NEW_12BIT_INC_DEC_0_0 [design_1_new_12bit_inc_dec_0_0_d...]
+Compiling architecture behavioral of entity xil_defaultlib.D_FF [d_ff_default]
+Compiling architecture behavioral of entity xil_defaultlib.Program_counter [program_counter_default]
+Compiling architecture behavioral of entity xil_defaultlib.HA [ha_default]
+Compiling architecture behavioral of entity xil_defaultlib.FA [fa_default]
+Compiling architecture behavioral of entity xil_defaultlib.RCA_4 [rca_4_default]
+Compiling architecture behavioral of entity xil_defaultlib.Three_Bit_adder [three_bit_adder_default]
+Compiling architecture behavioral of entity xil_defaultlib.Two_Three_MUX [two_three_mux_default]
+Compiling architecture behavioral of entity xil_defaultlib.MY_ONE [my_one_default]
+Compiling architecture design_1_program_counter_0_0_arch of entity xil_defaultlib.design_1_Program_counter_0_0 [design_1_program_counter_0_0_def...]
+Compiling architecture behavioral of entity xil_defaultlib.Decoder_2_to_4 [decoder_2_to_4_default]
+Compiling architecture behavioral of entity xil_defaultlib.Decoder_3_to_8 [decoder_3_to_8_default]
+Compiling architecture behavioral of entity xil_defaultlib.Reg [reg_default]
+Compiling architecture behavioral of entity xil_defaultlib.RegBank [regbank_default]
+Compiling architecture design_1_regbank_0_0_arch of entity xil_defaultlib.design_1_RegBank_0_0 [design_1_regbank_0_0_default]
+Compiling architecture behavioral of entity xil_defaultlib.way2_4bit_MUX [way2_4bit_mux_default]
+Compiling architecture design_1_way2_4bit_mux_0_0_arch of entity xil_defaultlib.design_1_way2_4bit_MUX_0_0 [design_1_way2_4bit_mux_0_0_defau...]
+Compiling architecture structure of entity xil_defaultlib.design_1 [design_1_default]
+Compiling architecture behavioral of entity xil_defaultlib.LUT_16_7 [lut_16_7_default]
+Compiling architecture behavioral of entity xil_defaultlib.FINEL [finel_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_finel
+Built simulation snapshot TB_FINEL_behav
+
+****** Webtalk v2018.2 (64-bit)
+  **** SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+  **** IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Vivado -notrace
+couldn't read file "C:/Vivado": no such file or directory
+INFO: [Common 17-206] Exiting Webtalk at Fri Sep 12 11:33:28 2025...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 930.945 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Vivado project/Nano-processor-Designing-G29-/nano12bit_final/nano12bit_final/nano12bit_finel.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "TB_FINEL_behav -key {Behavioral:sim_1:Functional:TB_FINEL} -tclbatch {TB_FINEL.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+source TB_FINEL.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'TB_FINEL_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:18 . Memory (MB): peak = 935.949 ; gain = 5.004
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Sep 12 11:34:24 2025...
