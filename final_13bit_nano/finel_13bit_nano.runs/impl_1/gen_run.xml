@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1748251631">
   <File Type="PWROPT-DCP" Name="FINEL_13BIT_pwropt.dcp"/>
-  <File Type="BITSTR-BMM" Name="FINEL_13BIT_bd.bmm"/>
   <File Type="ROUTE-PWR" Name="FINEL_13BIT_power_routed.rpt"/>
   <File Type="PA-TCL" Name="FINEL_13BIT.tcl"/>
+  <File Type="BITSTR-BMM" Name="FINEL_13BIT_bd.bmm"/>
+  <File Type="OPT-DCP" Name="FINEL_13BIT_opt.dcp"/>
   <File Type="ROUTE-PWR-SUM" Name="FINEL_13BIT_power_summary_routed.pb"/>
   <File Type="REPORTS-TCL" Name="FINEL_13BIT_reports.tcl"/>
   <File Type="BG-DRC" Name="FINEL_13BIT.drc"/>
   <File Type="OPT-HWDEF" Name="FINEL_13BIT.hwdef"/>
-  <File Type="OPT-DCP" Name="FINEL_13BIT_opt.dcp"/>
   <File Type="OPT-DRC" Name="FINEL_13BIT_drc_opted.rpt"/>
   <File Type="PLACE-DCP" Name="FINEL_13BIT_placed.dcp"/>
   <File Type="PLACE-IO" Name="FINEL_13BIT_io_placed.rpt"/>
@@ -27,22 +27,22 @@
   <File Type="ROUTE-BLACKBOX-DCP" Name="FINEL_13BIT_routed_bb.dcp"/>
   <File Type="ROUTE-DRC" Name="FINEL_13BIT_drc_routed.rpt"/>
   <File Type="ROUTE-DRC-PB" Name="FINEL_13BIT_drc_routed.pb"/>
-  <File Type="BITSTR-LTX" Name="FINEL_13BIT.ltx"/>
   <File Type="ROUTE-DRC-RPX" Name="FINEL_13BIT_drc_routed.rpx"/>
-  <File Type="BITSTR-MMI" Name="FINEL_13BIT.mmi"/>
+  <File Type="BITSTR-LTX" Name="FINEL_13BIT.ltx"/>
   <File Type="ROUTE-METHODOLOGY-DRC" Name="FINEL_13BIT_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-MMI" Name="FINEL_13BIT.mmi"/>
   <File Type="BITSTR-RBT" Name="FINEL_13BIT.rbt"/>
   <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="FINEL_13BIT_methodology_drc_routed.rpx"/>
-  <File Type="BITSTR-SYSDEF" Name="FINEL_13BIT.sysdef"/>
   <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="FINEL_13BIT_methodology_drc_routed.pb"/>
+  <File Type="BITSTR-SYSDEF" Name="FINEL_13BIT.sysdef"/>
   <File Type="ROUTE-PWR-RPX" Name="FINEL_13BIT_power_routed.rpx"/>
   <File Type="ROUTE-STATUS" Name="FINEL_13BIT_route_status.rpt"/>
   <File Type="ROUTE-STATUS-PB" Name="FINEL_13BIT_route_status.pb"/>
   <File Type="ROUTE-TIMINGSUMMARY" Name="FINEL_13BIT_timing_summary_routed.rpt"/>
   <File Type="ROUTE-TIMING-PB" Name="FINEL_13BIT_timing_summary_routed.pb"/>
   <File Type="ROUTE-TIMING-RPX" Name="FINEL_13BIT_timing_summary_routed.rpx"/>
-  <File Type="ROUTE-CLK" Name="FINEL_13BIT_clock_utilization_routed.rpt"/>
   <File Type="RDI-RDI" Name="FINEL_13BIT.vdi"/>
+  <File Type="ROUTE-CLK" Name="FINEL_13BIT_clock_utilization_routed.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-DCP" Name="FINEL_13BIT_postroute_physopt.dcp"/>
   <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="FINEL_13BIT_postroute_physopt_bb.dcp"/>
   <File Type="BITSTR-NKY" Name="FINEL_13BIT.nky"/>
@@ -118,9 +118,9 @@
     <Step Id="post_route_phys_opt_design"/>
     <Step Id="write_bitstream"/>
   </Strategy>
-  <BlockFileSet Type="BlockSrcs" Name="design_1_Instruction_decorder_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="design_1_ALU_0_1"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_MUX_OVERF_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_1_ALU_0_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_1_Instruction_decorder_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_way3_4bit_MUX_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_COMPARITER_0_0"/>
 </GenRun>
